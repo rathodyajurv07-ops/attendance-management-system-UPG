@@ -1,0 +1,23 @@
+<div class="container mt-4">
+  <h2>Add New Student</h2>
+  <form id="addStudentForm">
+    <div class="mb-3">
+      <label class="form-label">Student Name</label>
+      <input type="text" id="studentName" class="form-control" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Student ID</label>
+      <input type="text" id="studentId" class="form-control" required>
+    </div>
+    <button type="submit" class="btn btn-primary">Add Student</button>
+  </form>
+
+  <h3 class="mt-5">Students List</h3>
+  <input type="text" id="searchInput" onkeyup="searchStudent()" placeholder="Search Student" class="form-control mb-3">
+  <table class="table table-bordered">
+    <thead>
+      <tr><th>#</th><th>Name</th><th>ID</th><th>Action</th></tr>
+    </thead>
+    <tbody id="studentTable"></tbody>
+  </table>
+</div>
